@@ -1,0 +1,97 @@
+/* Reset básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Corpo da página */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #00a859, #f7d117);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Cabeçalho */
+header {
+    background-color: rgba(0,0,0,0.7);
+    color: #fff;
+    text-align: center;
+    padding: 40px 20px;
+}
+header h1 {
+    font-size: 2.5em;
+    margin-bottom: 10px;
+}
+header p {
+    font-size: 1.2em;
+}
+
+/* Navegação */
+nav {
+    background-color: #006400;
+    padding: 15px;
+    text-align: center;
+}
+nav a {
+    color: #fff;
+    margin: 0 20px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+nav a:hover {
+    color: #f7d117;
+}
+
+/* Seções */
+section {
+    padding: 40px;
+    background-color: rgba(255,255,255,0.95);
+    margin: 30px auto;
+    width: 80%;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.2);
+}
+section h2 {
+    color: #006400;
+    margin-bottom: 20px;
+    font-size: 1.8em;
+}
+
+/* Lista de motivos */
+ul {
+    list-style-type: none;
+    padding: 0;
+}
+ul li {
+    background: #e6ffe6;
+    margin: 12px 0;
+    padding: 15px;
+    border-left: 6px solid #006400;
+    border-radius: 6px;
+    font-size: 1.1em;
+    transition: transform 0.2s;
+}
+ul li:hover {
+    transform: scale(1.02);
+}
+
+/* Imagens */
+img {
+    max-width: 100%;
+    border-radius: 12px;
+    margin-top: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.3);
+}
+
+/* Rodapé */
+footer {
+    background-color: rgba(0,0,0,0.7);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    font-size: 1em;
+}
